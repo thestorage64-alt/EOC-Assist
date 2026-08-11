@@ -1,0 +1,30 @@
+# Build output
+WebView2 version/dist/
+WebView2 version/build/
+WebView2 version/web_app.spec
+WebView2 version/installer.iss
+
+# Node
+WebView2 version/node_modules/
+WebView2 version/package-lock.json
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environment
+.venv/
+
+# Data files (created at runtime)
+data/eoc_app.db
+
+# Temp uploads
+static/*
+
+# Logs
+*.log
+
+# OS
+Thumbs.db
+.DS_Store
